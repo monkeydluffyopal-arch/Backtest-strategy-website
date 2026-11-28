@@ -192,7 +192,7 @@ def signal_donchian(df, length):
 # 7. ROC Momentum (Liem) – Momentum
 # ===================================================================
 def params_roc():
-    length = st.selectbox("ROC period (days)", [60, 120], key="roc_len")
+    length = st.selectbox("ROC period (bars)", [60, 120], key="roc_len")
     return {"length": length}
 
 

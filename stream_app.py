@@ -1,13 +1,17 @@
 import streamlit as st
 
+st.set_page_config(
+    page_title="Trading Strategy Backtester & Live Simulator",
+    page_icon="📈",
+    layout="wide",
+)
+
 page = st.navigation(
     [
-        st.Page("app_pages/introduction.py", title = "Introduction", icon = "👋"),
-        st.Page("app_pages/app_test.py", title = "Uber in NY", icon = "👋"),
-        # st.Page("app_pages/test_2.py",title = "Backtest", icon = "📈"),
-        st.Page("app_pages/test_3.py",title = "Risk Management", icon = "🌍"),
-        st.Page("app_pages/strat_display.py",title = "Backtest", icon = "📈"),
-        st.Page("app_pages/compare.py", title="Compare Strategies", icon="⚖️"),
+        st.Page("app_pages/introduction.py", title="Introduction", icon="🏠"),
+        st.Page("app_pages/strat_display.py", title="Backtest", icon="📈"),
+        st.Page("app_pages/live_sim.py", title="Live Simulation", icon="⚡"),
+        st.Page("app_pages/compare.py", title="Report", icon="📊"),
     ]
 )
 
